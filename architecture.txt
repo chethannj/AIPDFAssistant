@@ -1,0 +1,25 @@
+Streamlit (UI) → PyPDF2 (Extract Text) → OpenAI (Generate Notes) → Streamlit (Display & Download)
+   
+   ┌───────────────────────────┐
+   │       User Interface       │
+   │       (Streamlit)          │
+   └──────────────┬────────────┘
+                  │ Upload PDF
+                  ▼
+   ┌───────────────────────────┐
+   │    Text Extraction Layer   │
+   │          (PyPDF2)          │
+   └──────────────┬────────────┘
+                  │ Extracted text
+                  ▼
+   ┌───────────────────────────┐
+   │      AI Processing Layer   │
+   │     (OpenAI - ChatGPT)     │
+   └──────────────┬────────────┘
+                  │ AI Notes
+                  ▼
+   ┌───────────────────────────┐
+   │     Output Layer (UI)      │
+   │  Display + Download Notes  │
+   └───────────────────────────┘
+
